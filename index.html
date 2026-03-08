@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>⚡ TELECOM MAP</title>
+  <meta name="description" content="Application de gestion du réseau télécom - MSAN, SR, PC" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div id="topbar">
+    <span id="logo">⚡ TELECOM MAP</span>
+    <div id="hover-info"></div>
+    <div id="search-area">
+      <input id="searchInput" placeholder="Rechercher MSAN ou constitution..." />
+      <button id="searchBtn">🔍</button>
+    </div>
+    <button id="createBtn">➕ Créer</button>
+  </div>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Picking coords banner -->
+  <div id="pickBanner" class="hidden">📍 Cliquez sur la carte pour sélectionner les coordonnées</div>
+
+  <!-- Modal overlay -->
+  <div id="modal" class="hidden">
+    <div id="modalContent"></div>
+  </div>
+
+  <!-- Search results overlay -->
+  <div id="searchModal" class="hidden">
+    <div id="searchContent"></div>
+  </div>
+
+  <!-- Port choice modal -->
+  <div id="portChoiceModal" class="hidden">
+    <div id="portChoiceContent"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
